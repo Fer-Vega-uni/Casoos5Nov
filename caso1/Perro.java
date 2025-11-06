@@ -1,0 +1,16 @@
+public class Perro {
+
+	private string nombre;
+	private string color;
+
+	public void ladrar() {
+		// TODO - implement Perro.ladrar
+		throw new UnsupportedOperationException();
+	}
+
+	public void comer() {
+		// TODO - implement Perro.comer
+		throw new UnsupportedOperationException();
+	}
+
+}
